@@ -14,25 +14,25 @@ public class Be10Main {
 		double chemistry = input.nextDouble();
 
 		if (math < 5 || physics < 5 || chemistry < 5) {
-			System.out.println("Ban la hoc sinh kem!");
+			System.out.println("You is flunk out!11");
 		} else {
-			double avg = Math.round((math + physics + chemistry) / 3 * 100) / 100.0;
-			System.out.println("Diem cua ban la: " + avg);
+			double avg = Math.round((math + physics + chemistry) / 3 * 10) / 10.0;
+			System.out.println("Your average score is: " + avg);
 			switch ((int) avg) {
 			case 9, 10:
-				System.out.println("xuat sac");
+				System.out.println("You are an excellent student.");
 				break;
 			case 8:
-				System.out.println("gioi");
+				System.out.println("You are a good student.");
 				break;
 			case 7:
-				System.out.println("kha");
+				System.out.println("You are a good student.");
 				break;
 			case 6:
-				System.out.println("trung binh");
+				System.out.println("You are an average student.");
 				break;
 			case 5:
-				System.out.println("yeu");
+				System.out.println("You are a weak student.");
 				break;
 
 			default:
